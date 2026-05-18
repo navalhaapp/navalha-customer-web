@@ -24,7 +24,8 @@ class CreateScheduleEndPoint {
       "barbershop_id": barberShopId,
       "transaction_amount": amount,
       "schedule_services": listService,
-      "customer_name": null
+      "customer_name": null,
+      "schedule_origin": "customer_web"
     };
     try {
       var response = await dio.post(
